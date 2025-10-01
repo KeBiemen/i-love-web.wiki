@@ -150,12 +150,13 @@ Flow layout, dit is de manier waarop block- en inline-elementen op een pagina wo
 schrijf op welke layout modes je per onderdeel nodig hebt voor het ontwerp van de opdrachtgever. 
 
 ### Dinsdag 30-09
+CSS challenge: FLEXBOX
 
 ### woensdag 01-10
 3 eigenschappen van leesbare tekst
 - font-size 16px
 - line-height 1.4
-- max-width
+- max-width 10-12 woorden
 
 stappen om mobile first te gaan werken, en hoe kun je dit aan je code zien. 
 mediaquerys met minwidth te gebruiken in de body. maak gebruik van CSS nesting. 
