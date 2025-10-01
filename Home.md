@@ -152,6 +152,13 @@ schrijf op welke layout modes je per onderdeel nodig hebt voor het ontwerp van d
 ### Dinsdag 30-09
 
 ### woensdag 01-10
+3 eigenschappen van leesbare tekst
+- font-size
+- line-height
+- max-width
+
+stappen om mobile first te gaan werken, en hoe kun je dit aan je code zien. 
+mediaquerys met minwidth te gebruiken in de body. maak gebruik van CSS nesting. 
 
 ### donderdag 02-10
 
