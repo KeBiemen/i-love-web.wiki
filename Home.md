@@ -153,8 +153,8 @@ schrijf op welke layout modes je per onderdeel nodig hebt voor het ontwerp van d
 
 ### woensdag 01-10
 3 eigenschappen van leesbare tekst
-- font-size
-- line-height
+- font-size 16px
+- line-height 1.4
 - max-width
 
 stappen om mobile first te gaan werken, en hoe kun je dit aan je code zien. 
