@@ -164,6 +164,14 @@ mediaquerys met minwidth te gebruiken in de body. maak gebruik van CSS nesting.
 ### donderdag 02-10
 
 ### vrijdag 03-10
+3 dingen die ik heb geleerd van iemand anders ze code?
+meer comments plaatsen die de css uitleggen. 
+wat kon je met de feedback die je hebt ontvangen doen en waar gaan je maandag aan werken?
+wat zou je de volgende keer beter doen met feedback geven. 
+
+tip mentor:
+HTML is het handig om op te zoeken welke elementen gebruikt worden en hoe het eruit ziet. 
+probeer one column layout af te maken en daarna focus op responsiveness begin 320px en steeds breder. 
  
 
     
