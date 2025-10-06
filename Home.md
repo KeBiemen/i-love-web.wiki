@@ -174,6 +174,19 @@ HTML is het handig om op te zoeken welke elementen gebruikt worden en hoe het er
 probeer one column layout af te maken en daarna focus op responsiveness begin 320px en steeds breder. 
  
 
+##    week 3
+### Maandag 06-10
+3 code conventies:
+- Geef je HTML ademruimte
+- Schrijf je CSS selectors in dezelfde volgorde als de HTML
+- Nest je media queries
+
+2 ideeën waar je de leesbaarheid kan verbeteren. 
+inspringen duidelijker lezen
+
+
+refractoren van je code houdt in: het herstructureren van je code zodat het beter leesbaar is voor jezelf en anderen. 
+
     
 
    
