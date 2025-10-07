@@ -198,3 +198,4 @@ https://css-tricks.com/a-complete-guide-to-css-media-queries/
 https://learnprogramming.online/
 https://learnhtmlcss.online/?utm_source=learnprogramming.online
 https://validator.w3.org/
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flex-wrap
