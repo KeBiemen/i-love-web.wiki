@@ -187,7 +187,12 @@ inspringen duidelijker lezen
 
 refractoren van je code houdt in: het herstructureren van je code zodat het beter leesbaar is voor jezelf en anderen. 
 
-    
+   ### woensdag 08-10
+wat vond je van de feedback die je hebt ontvangen van de mentor en welke ga je verwerken voor je sprint review. 
+ik vond de feedback goed en het waren zeker dingen waar ik aan kan werken. dingen waar ik zeker aan ga werken is de witruimte aanpassen, afbeeldingen verschillend maken, tekst duidelijker neer zetten en meer contrast laten zien in de filter. 
+
+wat is de belangrijkste vraag voor de opdrachtgever tijdens de sprint review. 
+is dit het design wat je ongeveer voor ogen hebt?  
 
    
 
