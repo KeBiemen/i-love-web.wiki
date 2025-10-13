@@ -194,7 +194,25 @@ ik vond de feedback goed en het waren zeker dingen waar ik aan kan werken. dinge
 wat is de belangrijkste vraag voor de opdrachtgever tijdens de sprint review. 
 is dit het design wat je ongeveer voor ogen hebt?  
 
-   
+#  Sprint 3
+
+##    week 1
+
+### Maandag 13-10
+waarom is toegankelijkheid belangrijk?
+
+taken voor woensdag
+
+ -   Je hebt een Lighthouse Accessibility test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki
+ -   Je hebt een keyboard navigatie test gedaan op een bestaande website en gedocumenteerd in de Wiki
+ -   Je hebt een screen reader test gedaan op een bestaande website en gedocumenteerd in de Wiki
+ -   Je hebt een interactive elements test gedaan op een bestaande website en gedocumenteerd in de Wiki
+ -  Je hebt een headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de Wiki
+
+
+3 moeilijke WCAG richtlijnen
+
+welke taak of issue ga je als eerste op pakken voor de leertaak?
 
 ##  bronnen
 https://flukeout.github.io/#
