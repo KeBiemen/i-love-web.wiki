@@ -7,7 +7,7 @@ aantekeningen:
 <img width="750" height="750" alt="afbeelding" src="https://github.com/user-attachments/assets/a8c5fb8c-5667-45ea-bbda-5c32be5c2892" />
 
 
-zijn doel was om lekker nerderig te zijn en experimenteren met dingen die je intressant vind. Dit is een linkje van zijn website waar hij zijn projecten neerzet. https://martijnnieuwenhuizen.nl/
+zijn doel was om "to nerd out", te experimenteren met dingen die je intressant vind. Dit is een linkje van zijn website waar hij zijn projecten neerzet. https://martijnnieuwenhuizen.nl/
 
 
 Vasillis van Gemert 
