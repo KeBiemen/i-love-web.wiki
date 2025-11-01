@@ -1,7 +1,4 @@
-Welcome to the i-love-web wiki
 
-
-#  Sprint 1
 
 ##   week 1
 
