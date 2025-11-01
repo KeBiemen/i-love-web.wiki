@@ -1,5 +1,3 @@
-#  Sprint 2
-
 ##    week 1
 
 ### Maandag 22-09
