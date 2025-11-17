@@ -7,3 +7,16 @@ https://studiodumbar.com/work/transavia
 1. Een styleguide is essentieel voor het begrijpen en toepassen van een huisstijl.
 2. Een styleguide geeft voorbeelden en uitleg over hoe iets eruit moet zien.
 3.Een styleguide helpt bij het ontwerpen en bouwen van een website, zodat de verschillende elementen consistent worden toegepast.
+
+
+# week 2
+
+begrippen
+basisregels voor goede leesbare teksten
+front stack
+font famliy serif, monospace
+@ fontface
+hyphens
+absolute lengths, font relative lenghts units, iewport relative units
+
+hoe ga ik de opdracht "hoe lezen we" toepassen aan mijn opracht. 
