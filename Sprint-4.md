@@ -20,3 +20,11 @@ hyphens
 absolute lengths, font relative lenghts units, iewport relative units
 
 hoe ga ik de opdracht "hoe lezen we" toepassen aan mijn opracht. 
+
+
+woe 19
+waarom heeft elke input een label nodig
+wat doe je met de attributen type autocomplete, input mode enterkeyhint
+wat doe fieldset en legends
+wat doe required maxlengt min max step
+weke input pseudo-classes ken je nog niet maak met allemaal een demo
