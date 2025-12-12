@@ -54,11 +54,72 @@ stabel en predictable
 
 
 niet in design sytem
-paginga specifieke ui
+pagina specifieke ui
 complete pagina
 one offs
 experimenten
 specifieke dingen in een product
+
+<img width="500" height="500" alt="afbeelding" src="https://github.com/user-attachments/assets/f2d4f4bf-fcd5-47e3-b619-205ac6aecddb" />
+
+
+Brian Bors 12-12
+digitale toegankelijkheid
+beperkingen komen voort in wat mensen kunnen
+een omgeving designen digitaal, moet je doen voor alle mensen. 
+curb cut effect, ontworpen voor beperkingen zijn ook nuttig voor mensen zonder beperking. 
+web-design voor mensen met een beperking helpt iedereen. een website toegankelijker maken maakt de website index-seerbaar. 
+
+the social model of disability. 
+
+wcag teksten lezen
+1. all non-text thtat is presented to the user 
+2. has a text alternative that serves the equivalent purpose. 
+3. except fot the situation below.
+
+1. relevante situatie
+2. eis 
+3. uitzonderingen 
+
+als je de gebruiker confronteert met niet contextuele content. zoals een plaatje 2.  is de eis, de afbeelding heeft een alt nodig. 3 zijn de situaties waar je dat niet hoeft te doen. 
+
+wcag technologie agnostisch geschreven, je kan het toepassen op apps, documenten, games,  informatiezuilen, etc. 
+en is daarom niet specifiek geschreven. agnostisch geschreven omdat ze bang waren dat alle websites gemaakt worden met flash of andere technologie die toen nog niet bestond. 
+
+1.2.3
+1 principe
+percieveble - ouput kan de gebruiker mee krijgen wat er gebeurd op de website
+operable - input website bedienen met muis of toetsenbord. 
+understandable - output moet ook begrepen worden. taal goed aangeven voor voorlees-software
+robus - compatible met hulpsofware en toekomstige. 
+
+2 richtlijn
+3 succescriteria
+
+meest afgekeurde 2 sc
+1.3.1
+Information, structure, and relationships conveyed through presentation - can be programmatically determined or are available in text.
+alles wat je met vormgeving duidelijk maakt moet je ook in de code of in tekst duidelijk makem. 
+
+4.1.2
+hamburgermenu
+wat is de rol van het element, button
+naar menu openen. 
+
+aria set van extra attributen om het toegankelijker te maken, geen aria is beter dan slechte. 
+
+ slecht>>> `<div> role="presentation" </div` -> element is slechts bedoeld voor vormgeving doeleindes. 
+
+aria is niet bedoeld voor html, maar voor alle talen, html is een voorbeeld, je kan het ook toevoegen aan een svg
+
+goed>>`<div? role-'tree' </div>`
+
+niet automatisch testen
+
+
+
+[ARIA Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
+
 
 
 
