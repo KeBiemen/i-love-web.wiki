@@ -13,6 +13,7 @@ de volgende stap die we moeten gaan maken is elkaar helpen en samen beter worden
 * feedback geven aan elkaar. 
 
 ### woensdag 07-01-2026
+<3
 
 ### vrijdag 07-01-2026
 
