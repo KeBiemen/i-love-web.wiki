@@ -24,6 +24,10 @@ de volgende stap die we moeten gaan maken is elkaar helpen en samen beter worden
 ### woensdag 14-01-2026
 
 ### vrijdag 16-01-2026
+min user test ging beter in de zin dat er betere feedback werd gegeven. 
+verbeter punten waren:
+zet tekst in de knop en ook wanneer het artikel is uitgeklapt. 
+ik loop op schema ik moet de header nog stylen en een popup formulier maken
 
 ## week 3
 
