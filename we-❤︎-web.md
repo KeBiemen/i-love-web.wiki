@@ -119,6 +119,18 @@ niet automatisch testen
 
 [ARIA Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
+Marcel Fleuren
+north star, de stip in de horizon hier werk je naar toe, die weg ga je bouwen en moet meetbaar zijn. vanuit daar werk je naar een productvisie. code moet waarde toevoegen en moet dienen voor die north star. 
+
+cone of uncertainty, daar wil je zo diep mogelijk zodat je weet wat je precies moet doen, meer naar beneden naar de uncertainty. weinig complexiteit, daar wil je blijven, hoe meer je toevoegt hoe minder grip je krijgt op je product. 
+
+productverantwoordelijkheid
+nut en noodzaak
+is het nodig
+complexiteit wie gaat dit onderhouden
+betrouwbaarheid, fout afhandeling
+
+
 
 
 
