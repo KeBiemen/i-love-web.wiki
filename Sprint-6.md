@@ -32,6 +32,11 @@ ik loop op schema ik moet de header nog stylen en een popup formulier maken
 ## week 3
 
 ### maandag 19-01-2026
+met welke code conventies heb je nog moeite
+
+welke andere code vond je prettig
+
+hoeveel tijd heb je nodig voor het refactoren van je code
 
 ### woensdag 21-01-2026
 
