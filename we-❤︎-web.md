@@ -1,7 +1,7 @@
-Tolga Doganer is een ex student die nu bij Funda werkt hij vertelde over zijn ervaring in de opleiding en in het werkveld. 
+# Tolga Doganer is een ex student die nu bij Funda werkt hij vertelde over zijn ervaring in de opleiding en in het werkveld. 
 ik heb geleerd hoe het proces van studeren naar het het vinden van een baan  ongeveer werkt
 
-Martijn Nieuwenhuizen 
+# Martijn Nieuwenhuizen 
 wat ik heb geleerd is hoe het in de werkelijkheid met een opdrachtgever werkt.
 aantekeningen:
 <img width="750" height="750" alt="afbeelding" src="https://github.com/user-attachments/assets/a8c5fb8c-5667-45ea-bbda-5c32be5c2892" />
@@ -10,12 +10,12 @@ aantekeningen:
 zijn doel was om "to nerd out", te experimenteren met dingen die je intressant vind. Dit is een linkje van zijn website waar hij zijn projecten neerzet. https://martijnnieuwenhuizen.nl/
 
 
-Vasillis van Gemert 
+# Vasillis van Gemert 
 vertelde over zichzelf en zijn werk met klokken. ook ging het grootte deel over het proces van het maken van een site die hij voor een blind persoon. waarbij hij gebruik maakte van grappige teksten die die de voice over zei over wat er op het scherm gebeurde.  wat ik hieruit heb geleerd is dat je een site toegankelijk op een creatieve en niet saaie manier. 
 aantekeningen:
 <img width="750" height="750" alt="afbeelding" src="https://github.com/user-attachments/assets/78132e54-715a-4ab9-a81f-507d19afef81" />
 
-Trystian Offerman 21-11-2025
+# Trystian Offerman 21-11-2025 ### Trystian Offerman 21-11-2025
 design syteem bij Decathlon
 staff engineer 
 ecommerce
@@ -63,7 +63,7 @@ specifieke dingen in een product
 <img width="500" height="500" alt="afbeelding" src="https://github.com/user-attachments/assets/f2d4f4bf-fcd5-47e3-b619-205ac6aecddb" />
 
 
-Brian Bors 12-12
+# Brian Bors 12-12
 digitale toegankelijkheid
 beperkingen komen voort in wat mensen kunnen
 een omgeving designen digitaal, moet je doen voor alle mensen. 
@@ -119,7 +119,7 @@ niet automatisch testen
 
 [ARIA Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
-Marcel Fleuren
+# Marcel Fleuren
 north star, de stip in de horizon hier werk je naar toe, die weg ga je bouwen en moet meetbaar zijn. vanuit daar werk je naar een productvisie. code moet waarde toevoegen en moet dienen voor die north star. 
 
 cone of uncertainty, daar wil je zo diep mogelijk zodat je weet wat je precies moet doen, meer naar beneden naar de uncertainty. weinig complexiteit, daar wil je blijven, hoe meer je toevoegt hoe minder grip je krijgt op je product. 
