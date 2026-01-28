@@ -15,7 +15,7 @@ vertelde over zichzelf en zijn werk met klokken. ook ging het grootte deel over 
 aantekeningen:
 <img width="750" height="750" alt="afbeelding" src="https://github.com/user-attachments/assets/78132e54-715a-4ab9-a81f-507d19afef81" />
 
-# Trystian Offerman 21-11-2025 ### Trystian Offerman 21-11-2025
+# Trystian Offerman 21-11-2025 
 design syteem bij Decathlon
 staff engineer 
 ecommerce
