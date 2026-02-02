@@ -7,6 +7,7 @@ wanneer moet je je server herstarten?
 Voor wijzigingen in server.js 
 
 wat moet je doen om je server te herstarten?
+control c
 
 
 heb je highlighting voor liquid code aan staan?
