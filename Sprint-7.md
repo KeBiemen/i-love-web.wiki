@@ -19,3 +19,17 @@ wat staat er in de node_modules map?
 al gemaakte code voor een website
 
 welke liquid filters heb je al gebruikt?
+
+### woensdag 04-02-2026
+
+hoe zou je liquid beschrijven
+
+wat kun je met liquid filter doen
+kun je liquid code in de browser zien als je html broncode bekijkt
+waar wordt de liquid code uitgevoerd
+waar wordt html uitgevoers
+wat is een route
+wat hebben routes met bestandsnamen te maken
+kun je in je browser zien welke bestanden je voor views hebt gebruikt
+wat doet json.parcel()
+
