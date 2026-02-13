@@ -131,7 +131,8 @@ complexiteit wie gaat dit onderhouden
 betrouwbaarheid, fout afhandeling
 
 
-
+# Susan Lau 
+campspace, snippets, rbnb, matching ids. data in lots of databases. 
 
 
 
