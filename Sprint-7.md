@@ -27,9 +27,19 @@ hoe zou je liquid beschrijven
 wat kun je met liquid filter doen
 kun je liquid code in de browser zien als je html broncode bekijkt
 waar wordt de liquid code uitgevoerd
-waar wordt html uitgevoers
+waar wordt html uitgevoerd
 wat is een route
 wat hebben routes met bestandsnamen te maken
 kun je in je browser zien welke bestanden je voor views hebt gebruikt
 wat doet json.parcel()
+
+## Week 3
+
+### 16-02-2026
+
+leg je tekening uit
+
+vergelijk met de uitleg van julia evans
+
+
 
