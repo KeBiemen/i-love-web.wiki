@@ -134,5 +134,25 @@ betrouwbaarheid, fout afhandeling
 # Susan Lau 
 campspace, snippets, rbnb, matching ids. data in lots of databases. 
 
+#robin
+
+q42 https://punch.baby/
+solliscatie van 3 weken
+accessibility is saai
+europese wet voor toegankelijkheid
+nrc puzzel hub, voldoen aan de wcag cheklist. 
+begint met ticket/taak/ projectboard
+animatie weg met prefers motion, maar wat als iemand niet weet wat dat is.  
+crossfade, pauzeknop. 
+hintknoppen, met screenreader, sodoku is nooit accesible, maar er zijn meerdere redenen dan blind zijn. 
+
+niet voor mensen die het nodig hebben maar ook mensen die het niet nodig hebben.  het is voor iedereen
+accesiblity = enhancement
+het geeft waarde. 
+
+
+swelte is voor een dynamische website, framework. ander taal gebouwd op js
+
+
 
 
