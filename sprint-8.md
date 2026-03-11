@@ -35,3 +35,6 @@ JSON-begrippen:
 
 👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben | person?groupBy[]=fav_tag&aggregate[count]=*
 
+11 maart
+we hebben 6 experimenten met de query parameter in directus kunnen maken. 
+met de liquid filters moet ik nog oefenen. 
