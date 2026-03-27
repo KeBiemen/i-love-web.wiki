@@ -153,6 +153,13 @@ het geeft waarde.
 
 swelte is voor een dynamische website, framework. ander taal gebouwd op js
 
+#bram Duvigneau
+leuk met nieuwe dingen maken, begonnen als backend. 
+toegankelijkheid, dingen bouwen die impact maken die simpel zijn. 
+
+development op een manier van een blinde-stok. tik obstakel aan hoe moet je daarmee omgaan. de hond ben je bezig met waar ga ik naar toe en hoe wil ik daar naar toe. tool die zorgt dat je bezig kan zijn wat er om je heen gebeurt. tools moeten beter gemaakt worden. 
+robot hond, uitgangspunt an een hond in een apparaat. werkt altijd op dezelfde manier. machine van een hond.  je mist toch dingen. de intuitie van een hond.  waymo, auto met niemand achter het stuur. testen met screenreader. 
+
 
 
 
