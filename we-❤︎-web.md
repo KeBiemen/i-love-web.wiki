@@ -134,7 +134,7 @@ betrouwbaarheid, fout afhandeling
 # Susan Lau 
 campspace, snippets, rbnb, matching ids. data in lots of databases. 
 
-#robin
+# robin
 
 q42 https://punch.baby/
 solliscatie van 3 weken
@@ -153,7 +153,7 @@ het geeft waarde.
 
 swelte is voor een dynamische website, framework. ander taal gebouwd op js
 
-#bram Duvigneau
+# bram Duvigneau
 leuk met nieuwe dingen maken, begonnen als backend. 
 toegankelijkheid, dingen bouwen die impact maken die simpel zijn. 
 
